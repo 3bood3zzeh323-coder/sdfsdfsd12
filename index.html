@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>From Arwa to Ahmed ❤️</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+height:100vh;
+overflow:hidden;
+display:flex;
+justify-content:center;
+align-items:center;
+background:url("https://images.unsplash.com/photo-1519052537078-e6302a4968d4?auto=format&fit=crop&w=1200&q=80") center/cover no-repeat;
+}
+
+body::before{
+content:"";
+position:fixed;
+inset:0;
+background:rgba(0,0,0,.45);
+backdrop-filter:blur(3px);
+}
+
+.container{
+position:relative;
+z-index:2;
+text-align:center;
+color:white;
+padding:20px;
+}
+
+h1{
+font-size:45px;
+margin-bottom:30px;
+text-shadow:0 0 15px pink;
+}
+
+.gift{
+font-size:120px;
+cursor:pointer;
+animation:float 2s ease-in-out infinite;
+transition:.3s;
+}
+
+.gift:hover{
+transform:scale(1.15);
+}
+
+p{
+margin-top:15px;
+font-size:25px;
+}
+
+.card{
+display:none;
+position:fixed;
+inset:0;
+background:rgba(0,0,0,.88);
+overflow:auto;
+padding:30px;
+z-index:5;
+}
+
+.box{
+max-width:900px;
+margin:40px auto;
+background:white;
+padding:30px;
+border-radius:20px;
+color:#333;
+line-height:1.9;
+box-shadow:0 0 25px hotpink;
+text-align:left;
+}
+
+.box h2{
+text-align:center;
+color:#ff4081;
+margin-bottom:20px;
+}
+
+button{
+display:block;
+margin:30px auto 0;
+padding:15px 35px;
+font-size:20px;
+border:none;
+border-radius:40px;
+background:#ff4d88;
+color:white;
+cursor:pointer;
+}
+
+button:hover{
+background:#ff0066;
+}
+
+#cats{
+display:none;
+position:fixed;
+inset:0;
+background:black;
+z-index:10;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+}
+
+#cats img{
+width:90%;
+max-width:700px;
+border-radius:20px;
+box-shadow:0 0 25px white;
+}
+
+#cats h2{
+margin-top:25px;
+color:white;
+font-size:40px;
+text-shadow:0 0 15px hotpink;
+}
+
+@keyframes float{
+50%{transform:translateY(-15px);}
+}
+</style>
+
+</head>
+<body>
+
+<div class="container">
+
+<h1>From Arwa to Ahmed ❤️</h1>
+
+<div class="gift" onclick="openGift()">🎁</div>
+
+<p>Click the Gift</p>
+
+</div>
+
+<div class="card" id="message">
+
+<div class="box">
+
+<h2>For My Love ❤️</h2>
+
+<p>
+
+Bby, I'm so so sorry for everything you've been through. It honestly breaks my heart seeing wut ur dealing with, n my heart is truly broken 4 u, but I need u 2 know smth... you're absolutely amazing.
+
+You're NOT wut they say u are, n u don't deserve anything they're doing 2 u.
+
+You're perfect in every way, n I'm honestly so happy I'm w/ a man like u, strong, brave, smart, sooo sooo sooo handsome, patient, mature, ambitious, amazing at everything u do, kind-hearted, n the sweetest person ever.
+
+U're literally everything beautiful in this world.
+
+I love u so much, n I feel so helpless cuz I'm not there w/ u.
+
+I rlly wish I could be by ur side, help u in any way, hold u close, hug u tight, n make u feel safe.
+
+But don't be scared, bby, I'll be w/ u soon, I promise.
+
+I'll do everything I can 2 make sure u never feel sad again, I'll always be there 4 u, take care of u, comfort u, n stay by ur side forever.
+
+I need u 2 stay strong n be patient cuz you're my husband, my brave hero.
+
+Take care, my love.
+
+<br><br>
+
+I love u so much, n I pray you're always okay.
+
+<br><br>
+
+💋 Kisses... mwaaaah 💋
+
+</p>
+
+<button onclick="nextPage()">Next ❤️</button>
+
+</div>
+
+</div>
+
+<div id="cats">
+
+<img src="https://images.unsplash.com/photo-1518791841217-8f162f1e1131?auto=format&fit=crop&w=1200&q=80">
+
+<h2>I Love You Forever ❤️</h2>
+
+</div>
+
+<script>
+
+function openGift(){
+document.getElementById("message").style.display="block";
+}
+
+function nextPage(){
+document.getElementById("cats").style.display="flex";
+}
+
+</script>
+
+</body>
+</html>
